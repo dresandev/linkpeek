@@ -17,7 +17,7 @@ export const DialogOverlay = forwardRef<
 	<DialogPrimitive.Overlay
 		ref={ref}
 		className={cn(
-			"fixed inset-0 bg-[hsl(0_0%_12%/0.8)] backdrop-blur-sm data-[state=closed]:animate-fade-out data-[state=open]:animate-fade-in",
+			"fixed inset-0 bg-[hsl(0_0%_12%/0.8)] backdrop-blur-xs data-[state=closed]:animate-fade-out data-[state=open]:animate-fade-in",
 			className
 		)}
 		{...props}
@@ -35,7 +35,7 @@ export const DialogContent = forwardRef<
 			ref={ref}
 			aria-describedby=""
 			className={cn(
-				"fixed inset-0 m-auto h-max max-h-[85vh] w-[90vw] max-w-[450px] overflow-y-auto rounded-[6px] bg-secondary-surface p-[25px] focus:outline-none data-[state=closed]:animate-hide-dialog data-[state=open]:animate-enter-dialog",
+				"fixed inset-0 m-auto h-max max-h-[85vh] w-[90vw] max-w-[450px] overflow-y-auto rounded-[6px] bg-secondary-surface p-[25px] focus:outline-hidden data-[state=closed]:animate-hide-dialog data-[state=open]:animate-enter-dialog",
 				className
 			)}
 			{...props}

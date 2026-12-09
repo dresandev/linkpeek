@@ -22,7 +22,7 @@ export const UpdateLinkDialog: React.FC<Props> = ({ link, afterUpdate }) => {
 	return (
 		<Dialog open={open} onOpenChange={setOpen}>
 			<DialogTrigger asChild>
-				<button className="relative z-10 flex w-full items-center gap-x-2 rounded-sm px-2 py-1.5 hover:bg-[hsl(0_0%_70%/0.1)]">
+				<button className="relative z-10 flex w-full items-center gap-x-2 rounded-xs px-2 py-1.5 hover:bg-[hsl(0_0%_70%/0.1)]">
 					<PencilIcon className="size-4" /> Editar
 				</button>
 			</DialogTrigger>

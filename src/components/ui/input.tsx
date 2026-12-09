@@ -6,7 +6,7 @@ interface Props extends React.InputHTMLAttributes<HTMLInputElement> {
 	variant?: "outlined" | "contained"
 }
 
-const inputVariants = cva("py-2 focus:outline-none", {
+const inputVariants = cva("py-2 focus:outline-hidden", {
 	variants: {
 		variant: {
 			outlined:

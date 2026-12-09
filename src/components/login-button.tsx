@@ -21,7 +21,7 @@ export const LoginButton = () => {
 			disabled={isPending}
 		>
 			<GitHubLogo className="size-7" />
-			<span className="flex-grow">Continuar con GitHub</span>
+			<span className="grow">Continuar con GitHub</span>
 		</button>
 	)
 }

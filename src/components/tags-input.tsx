@@ -163,7 +163,7 @@ export const TagsInput: FC<Props> = ({ className, tags, setTags, ...props }) => 
 				aria-controls="tags-popup"
 				aria-autocomplete="list"
 				aria-haspopup="listbox"
-				className="min-h-[28px] w-full max-w-56 rounded-[4px] bg-transparent focus:border focus:border-[hsl(0_0%_44%)] focus:outline-none"
+				className="min-h-[28px] w-full max-w-56 rounded-[4px] bg-transparent focus:border focus:border-[hsl(0_0%_44%)] focus:outline-hidden"
 				type="text"
 				autoComplete="off"
 				spellCheck="false"

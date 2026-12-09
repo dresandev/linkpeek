@@ -18,7 +18,7 @@ export const PopoverContent = forwardRef<
 			align={align}
 			sideOffset={sideOffset}
 			className={cn(
-				"w-[230px] rounded bg-[hsl(240_4%_22%)] p-1 text-sm shadow-[0_10px_38px_-10px_hsla(206,22%,7%,.35),0_10px_20px_-15px_hsla(206,22%,7%,.2)] will-change-[transform,opacity] data-[state=open]:data-[side=bottom]:animate-enter-popover",
+				"w-[230px] rounded-sm bg-[hsl(240_4%_22%)] p-1 text-sm shadow-[0_10px_38px_-10px_hsla(206,22%,7%,.35),0_10px_20px_-15px_hsla(206,22%,7%,.2)] will-change-[transform,opacity] data-[state=open]:data-[side=bottom]:animate-enter-popover",
 				className
 			)}
 			{...props}

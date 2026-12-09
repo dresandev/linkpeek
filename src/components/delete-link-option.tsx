@@ -27,7 +27,7 @@ export const DeleteLinkOption: React.FC<Props> = ({ id, afterDelete }) => {
 
 	return (
 		<button
-			className="flex w-full items-center gap-x-2 rounded-sm px-2 py-1.5 text-red-400 hover:bg-[hsl(0_0%_70%/0.1)] disabled:pointer-events-none disabled:opacity-75"
+			className="flex w-full items-center gap-x-2 rounded-xs px-2 py-1.5 text-red-400 hover:bg-[hsl(0_0%_70%/0.1)] disabled:pointer-events-none disabled:opacity-75"
 			onClick={handleDelete}
 			disabled={isPending}
 		>

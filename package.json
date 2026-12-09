@@ -18,7 +18,7 @@
     "clsx": "2.1.1",
     "dotenv": "18.0.10",
     "next": "16.5.1",
-    "next-auth": "5.0.0-beta.30",
+    "next-auth": "5.0.0-beta.32",
     "pg": "8.23.1",
     "playwright": "1.65.2",
     "react": "19.3.1",

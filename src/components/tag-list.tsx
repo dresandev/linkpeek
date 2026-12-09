@@ -12,7 +12,7 @@ export const TagList: React.FC<Props> = async ({ filters }) => {
 	const tags = await getTags()
 
 	return (
-		<DraggableWrapper className="no-scrollbar -mx-5 flex items-start gap-x-3 overflow-x-auto px-5 py-2">
+		<DraggableWrapper className="no-scrollbar -mx-5 flex items-start gap-x-2 md:gap-x-3 overflow-x-auto px-5 py-2">
 			<TagListPill name="Todo" isSelected={tagFilter === "Todo" && !titleFilter} />
 			{tags.map(({ id, name }) => (
 				<TagListPill key={id} name={name} isSelected={name === tagFilter} />

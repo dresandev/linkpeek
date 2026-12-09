@@ -1,7 +1,5 @@
 "use server"
 
-import { firefox } from "playwright"
-
 export const getPageMetadata = async (url: string) => {
 	try {
 		const encodedURIComponent = encodeURIComponent(
@@ -19,6 +17,8 @@ export const getPageMetadata = async (url: string) => {
 		)
 		const wsEndpoint = `wss://cdp.lambdatest.com/playwright?capabilities=${encodedURIComponent}`
 
+		// Import dinámico: playwright solo se carga al usarse, no con cualquier server action de la página
+		const { firefox } = await import("playwright")
 		const browser = await firefox.connect(wsEndpoint)
 		const page = await browser.newPage()
 
